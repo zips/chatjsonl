@@ -1,0 +1,24 @@
+{
+  "name": "chatjsonl",
+  "version": "0.1.0",
+  "private": true,
+  "description": "View and validate chat JSONL datasets for fine-tuning and evals in the browser. Nothing leaves your machine.",
+  "license": "MIT",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "next": "^16.5.3",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "typescript": "^5.9.0",
+    "vitest": "^5.1.2"
+  }
+}
